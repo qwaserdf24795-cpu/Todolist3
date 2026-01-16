@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Todo List</h1>
+
+        <div class="add-task">
+            <input type="text" id="taskInput" placeholder="새 할일을 입력하세요">
+            <button id="addBtn">추가</button>
+        </div>
+
+        <div class="board">
+            <div class="column" data-status="todo">
+                <h2>할일</h2>
+                <div class="task-list" id="todoList"></div>
+            </div>
+
+            <div class="column" data-status="progress">
+                <h2>진행중</h2>
+                <div class="task-list" id="progressList"></div>
+            </div>
+
+            <div class="column" data-status="done">
+                <h2>완료</h2>
+                <div class="task-list" id="doneList"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
